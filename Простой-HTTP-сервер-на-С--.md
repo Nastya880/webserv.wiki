@@ -17,3 +17,20 @@ type - тип связи. Не все typesсовместимы со всеми 
   > SOCK_DGRAM - Отсутствие подключения, ненадежный (UDP)
 * protocol - для каждого доступно только одно typeзначение, поэтому 0можно использовать значение.
 
+
+#  h1
+## h2
+### h3
+`ugly skobki`
+`ugl skobki`
+* tochki
+* tochki
+1. numb
+1. numb
+> vert
+> vert
+tire
+tire
+***
+
+
